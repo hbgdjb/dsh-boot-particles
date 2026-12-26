@@ -162,4 +162,4 @@ Fully quit the app (tray icon too) and start it again. Tested on Windows; the re
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.1 (MIT + No Capture License) — see [LICENSE](LICENSE).

@@ -4,7 +4,7 @@
   "private": true,
   "description": "Particle boot transition for the DeepSeek Harness desktop shell. Particles fly onto the real UI edges and the workspace fades in underneath.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "hbgdjb <2931621472@qq.com> (https://github.com/hbgdjb)",
   "repository": {
     "type": "git",
